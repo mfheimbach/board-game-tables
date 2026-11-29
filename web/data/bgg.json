@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-11-28T13:19:40.196Z",
+ "updated": "2026-11-29T13:36:24.988Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -397,7 +397,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1465
+   "pollVotes": 1466
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -478,7 +478,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 639
+   "pollVotes": 640
   },
   "295192": {
    "name": "Tinderblox",
@@ -726,7 +726,7 @@
     "Vangelis Bagiartakis",
     "Varnavas Timotheou"
    ],
-   "pollVotes": 505
+   "pollVotes": 506
   },
   "324711": {
    "name": "Schadenfreude",
@@ -735,7 +735,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7451,
+   "weight": 1.75,
    "best": [
     4
    ],
@@ -754,7 +754,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 63
+   "pollVotes": 64
   },
   "327778": {
    "name": "ito",
@@ -763,7 +763,7 @@
    "max": 10,
    "minTime": 10,
    "maxTime": 10,
-   "weight": 1.0108,
+   "weight": 1.0105,
    "best": [
     5,
     6
@@ -790,7 +790,7 @@
    "designers": [
     "326"
    ],
-   "pollVotes": 78
+   "pollVotes": 79
   },
   "329839": {
    "name": "So Clover!",
@@ -822,7 +822,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 223
+   "pollVotes": 224
   },
   "334379": {
    "name": "Doodle Dash",
@@ -1010,7 +1010,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 201
+   "pollVotes": 202
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1590,7 +1590,7 @@
     "Tim Eisner",
     "Ryan Swisher"
    ],
-   "pollVotes": 51
+   "pollVotes": 52
   },
   "419639": {
    "name": "Mind the Lines",
