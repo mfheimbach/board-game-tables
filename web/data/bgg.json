@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-11-29T13:36:24.988Z",
+ "updated": "2026-11-30T15:49:48.698Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -275,7 +275,7 @@
    "max": 12,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.5963,
+   "weight": 1.5971,
    "best": [
     6,
     7,
@@ -378,6 +378,7 @@
     "Wargame"
    ],
    "mechanics": [
+    "Action / Event",
     "Action Points",
     "Action Queue",
     "Action Retrieval",
@@ -941,7 +942,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 75,
-   "weight": 1.9605,
+   "weight": 1.9607,
    "best": [
     4
    ],
@@ -1306,7 +1307,7 @@
    "max": 5,
    "minTime": 120,
    "maxTime": 180,
-   "weight": 3.777,
+   "weight": 3.7785,
    "best": [
     4,
     5
@@ -1339,7 +1340,7 @@
    "designers": [
     "Adam Kwapiński"
    ],
-   "pollVotes": 120
+   "pollVotes": 122
   },
   "397598": {
    "name": "Dune: Imperium – Uprising",
@@ -1348,7 +1349,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5358,
+   "weight": 3.5365,
    "best": [
     4
    ],
@@ -1384,7 +1385,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 555
+   "pollVotes": 556
   },
   "400495": {
    "name": "JinxO",
@@ -1812,7 +1813,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3171,
+   "weight": 1.3253,
    "best": [
     4
    ],
@@ -1832,7 +1833,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 93
+   "pollVotes": 95
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -1841,7 +1842,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1069,
+   "weight": 3.1065,
    "best": [
     3
    ],
@@ -1868,7 +1869,7 @@
    "designers": [
     "Matt Leacock"
    ],
-   "pollVotes": 436
+   "pollVotes": 437
   },
   "436790": {
    "name": "Believe in Me! (Please)",
@@ -2158,7 +2159,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1713,
+   "weight": 1.1706,
    "best": [
     5,
     6
@@ -2188,7 +2189,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 262
+   "pollVotes": 264
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
