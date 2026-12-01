@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-11-30T15:49:48.698Z",
+ "updated": "2026-12-01T22:53:32.998Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2658,
+   "weight": 4.2667,
    "best": [
     4
    ],
@@ -823,7 +823,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 224
+   "pollVotes": 225
   },
   "334379": {
    "name": "Doodle Dash",
@@ -1385,7 +1385,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 556
+   "pollVotes": 557
   },
   "400495": {
    "name": "JinxO",
@@ -1591,7 +1591,7 @@
     "Tim Eisner",
     "Ryan Swisher"
    ],
-   "pollVotes": 52
+   "pollVotes": 53
   },
   "419639": {
    "name": "Mind the Lines",
@@ -1633,6 +1633,7 @@
    "maxTime": 120,
    "weight": 3,
    "best": [
+    1,
     2
    ],
    "rec": [
@@ -1662,7 +1663,7 @@
     "Francesco Grothe",
     "Dominik Schönleben"
    ],
-   "pollVotes": 9
+   "pollVotes": 10
   },
   "421254": {
    "name": "Fame & Fable",
@@ -1833,7 +1834,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 95
+   "pollVotes": 96
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -1842,7 +1843,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1065,
+   "weight": 3.1084,
    "best": [
     3
    ],
@@ -2159,7 +2160,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1706,
+   "weight": 1.1693,
    "best": [
     5,
     6
@@ -2189,7 +2190,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 264
+   "pollVotes": 270
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
