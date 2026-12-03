@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-01T22:53:32.998Z",
+ "updated": "2026-12-03T04:02:22.467Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.75,
+   "weight": 1.7547,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 64
+   "pollVotes": 66
   },
   "327778": {
    "name": "ito",
@@ -1063,7 +1063,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4663,
+   "weight": 3.4687,
    "best": [
     3,
     4
@@ -1094,7 +1094,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 618
+   "pollVotes": 619
   },
   "364356": {
    "name": "Company of Heroes: 2nd Edition",
@@ -1236,7 +1236,7 @@
    "designers": [
     "Kasper Lapp"
    ],
-   "pollVotes": 116
+   "pollVotes": 117
   },
   "379629": {
    "name": "Knarr",
@@ -1349,7 +1349,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5365,
+   "weight": 3.5372,
    "best": [
     4
    ],
@@ -1814,7 +1814,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3253,
+   "weight": 1.3333,
    "best": [
     4
    ],
@@ -2008,7 +2008,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.1818,
+   "weight": 2.1667,
    "best": [
     4
    ],
@@ -2160,7 +2160,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1693,
+   "weight": 1.1686,
    "best": [
     5,
     6
