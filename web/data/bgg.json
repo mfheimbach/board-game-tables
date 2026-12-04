@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-03T04:02:22.467Z",
+ "updated": "2026-12-04T05:23:36.728Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -321,7 +321,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 2.8815,
+   "weight": 2.8816,
    "best": [
     4
    ],
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8441,
+   "weight": 3.8443,
    "best": [
     4
    ],
@@ -488,7 +488,7 @@
    "max": 6,
    "minTime": 3,
    "maxTime": 15,
-   "weight": 1,
+   "weight": 1.0154,
    "best": [
     3,
     4
@@ -984,7 +984,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7177,
+   "weight": 3.7162,
    "best": [
     3
    ],
@@ -1011,7 +1011,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 202
+   "pollVotes": 203
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1063,7 +1063,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4687,
+   "weight": 3.4682,
    "best": [
     3,
     4
@@ -1465,7 +1465,7 @@
    "max": 6,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.3284,
+   "weight": 1.3382,
    "best": [
     4
    ],
@@ -1814,7 +1814,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3333,
+   "weight": 1.3294,
    "best": [
     4
    ],
@@ -1879,13 +1879,14 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 2.5,
+   "weight": 2.4,
    "best": [
     3
    ],
    "rec": [
     2,
-    3
+    3,
+    4
    ],
    "categories": [],
    "mechanics": [
@@ -1901,7 +1902,7 @@
     "Henneke Holst",
     "Cornel Krizsan"
    ],
-   "pollVotes": 4
+   "pollVotes": 5
   },
   "436842": {
    "name": "The Wondrous Museum",
@@ -2160,7 +2161,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1686,
+   "weight": 1.1673,
    "best": [
     5,
     6
@@ -2190,7 +2191,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 270
+   "pollVotes": 272
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2199,7 +2200,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0345,
+   "weight": 1.0339,
    "best": [
     4,
     5,
@@ -2229,7 +2230,7 @@
     "Eric Olsen",
     "Alyssa Swatek"
    ],
-   "pollVotes": 33
+   "pollVotes": 34
   },
   "465849": {
    "name": "Codenames: Critical Role Adventures",
