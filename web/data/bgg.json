@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-08T15:42:48.383Z",
+ "updated": "2026-12-09T18:06:27.652Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8449,
+   "weight": 3.8457,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1468
+   "pollVotes": 1469
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2681,
+   "weight": 4.2669,
    "best": [
     4
    ],
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7191,
+   "weight": 3.72,
    "best": [
     3
    ],
@@ -1064,7 +1064,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4694,
+   "weight": 3.4689,
    "best": [
     3,
     4
@@ -1527,7 +1527,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 60,
-   "weight": 2.3333,
+   "weight": 2.3276,
    "best": [
     4
    ],
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1061,
+   "weight": 3.1078,
    "best": [
     3
    ],
@@ -1880,7 +1880,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 2.4,
+   "weight": 2.3333,
    "best": [
     3
    ],
@@ -2162,7 +2162,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1673,
+   "weight": 1.1729,
    "best": [
     5,
     6
@@ -2192,7 +2192,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 279
+   "pollVotes": 280
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2240,8 +2240,9 @@
    "max": 4,
    "minTime": 25,
    "maxTime": 25,
-   "weight": 2.625,
+   "weight": 2.6667,
    "best": [
+    3,
     4
    ],
    "rec": [
@@ -2267,7 +2268,7 @@
     "Vlaada Chvátil",
     "Felix Podlesny"
    ],
-   "pollVotes": 12
+   "pollVotes": 13
   },
   "469375": {
    "name": "Deckers: Duplicity",
