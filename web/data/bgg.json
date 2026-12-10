@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-09T18:06:27.652Z",
+ "updated": "2026-12-10T19:56:22.729Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -583,7 +583,7 @@
    "designers": [
     "Shem Phillips"
    ],
-   "pollVotes": 238
+   "pollVotes": 239
   },
   "302596": {
    "name": "Hide-and-seek game",
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7679,
+   "weight": 1.7544,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 69
+   "pollVotes": 71
   },
   "327778": {
    "name": "ito",
@@ -1267,7 +1267,7 @@
    "designers": [
     "Thomas Dupont"
    ],
-   "pollVotes": 173
+   "pollVotes": 174
   },
   "380109": {
    "name": "Gibberers: The Word Game of Language Invention and Civilization Development",
@@ -1555,7 +1555,7 @@
    "designers": [
     "Manny Trembley"
    ],
-   "pollVotes": 79
+   "pollVotes": 80
   },
   "416079": {
    "name": "March of the Ants: Evolved Edition",
@@ -1871,7 +1871,7 @@
    "designers": [
     "Matt Leacock"
    ],
-   "pollVotes": 437
+   "pollVotes": 438
   },
   "436790": {
    "name": "Believe in Me! (Please)",
@@ -2153,7 +2153,7 @@
     "Carsten Rohlfs",
     "Ralf zur Linde"
    ],
-   "pollVotes": 12
+   "pollVotes": 13
   },
   "454103": {
    "name": "Magical Athlete",
@@ -2192,7 +2192,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 280
+   "pollVotes": 283
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
