@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-10T19:56:22.729Z",
+ "updated": "2026-12-11T21:06:46.053Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8457,
+   "weight": 3.8458,
    "best": [
     4
    ],
@@ -488,7 +488,7 @@
    "max": 6,
    "minTime": 3,
    "maxTime": 15,
-   "weight": 1.0154,
+   "weight": 1.0152,
    "best": [
     3,
     4
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7544,
+   "weight": 1.7586,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 71
+   "pollVotes": 73
   },
   "327778": {
    "name": "ito",
@@ -823,7 +823,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 225
+   "pollVotes": 226
   },
   "334379": {
    "name": "Doodle Dash",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.72,
+   "weight": 3.7209,
    "best": [
     3
    ],
@@ -1012,7 +1012,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 205
+   "pollVotes": 206
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1064,7 +1064,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4689,
+   "weight": 3.4695,
    "best": [
     3,
     4
@@ -1095,7 +1095,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 620
+   "pollVotes": 621
   },
   "364356": {
    "name": "Company of Heroes: 2nd Edition",
@@ -1466,7 +1466,7 @@
    "max": 6,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.3382,
+   "weight": 1.3333,
    "best": [
     4
    ],
@@ -1564,7 +1564,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.2321,
+   "weight": 3.2281,
    "best": [
     4
    ],
@@ -1806,7 +1806,7 @@
    "designers": [
     "John D. Clair"
    ],
-   "pollVotes": 40
+   "pollVotes": 41
   },
   "432456": {
    "name": "dnup",
@@ -1815,7 +1815,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3294,
+   "weight": 1.3333,
    "best": [
     4
    ],
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1078,
+   "weight": 3.1111,
    "best": [
     3
    ],
@@ -1943,7 +1943,7 @@
    "max": 5,
    "minTime": 30,
    "maxTime": 90,
-   "weight": 2.25,
+   "weight": 2.2,
    "best": [
     4
    ],
@@ -1977,7 +1977,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.4528,
+   "weight": 2.463,
    "best": [
     2
    ],
@@ -2001,7 +2001,7 @@
     "Simone Luciani",
     "Roberto Pellei"
    ],
-   "pollVotes": 50
+   "pollVotes": 51
   },
   "444234": {
    "name": "For the Gods!",
@@ -2162,7 +2162,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1729,
+   "weight": 1.1723,
    "best": [
     5,
     6
@@ -2201,7 +2201,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0339,
+   "weight": 1.0333,
    "best": [
     4,
     5,
