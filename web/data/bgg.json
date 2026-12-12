@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-11T21:06:46.053Z",
+ "updated": "2026-12-12T19:52:49.274Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8458,
+   "weight": 3.8461,
    "best": [
     4
    ],
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7586,
+   "weight": 1.7667,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 73
+   "pollVotes": 75
   },
   "327778": {
    "name": "ito",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7209,
+   "weight": 3.7204,
    "best": [
     3
    ],
@@ -1012,7 +1012,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 206
+   "pollVotes": 207
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1064,7 +1064,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4695,
+   "weight": 3.4689,
    "best": [
     3,
     4
@@ -1144,7 +1144,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.0164,
+   "weight": 3.0161,
    "best": [
     3
    ],
@@ -1299,7 +1299,7 @@
    "designers": [
     "Keisei"
    ],
-   "pollVotes": 18
+   "pollVotes": 19
   },
   "381248": {
    "name": "Nemesis: Retaliation",
@@ -1308,7 +1308,7 @@
    "max": 5,
    "minTime": 120,
    "maxTime": 180,
-   "weight": 3.7785,
+   "weight": 3.7718,
    "best": [
     4,
     5
@@ -1350,7 +1350,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5386,
+   "weight": 3.5393,
    "best": [
     4
    ],
@@ -2201,7 +2201,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0333,
+   "weight": 1.0328,
    "best": [
     4,
     5,
