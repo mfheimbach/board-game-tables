@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-12T19:52:49.274Z",
+ "updated": "2026-12-13T19:17:18.544Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -321,7 +321,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 2.8817,
+   "weight": 2.8811,
    "best": [
     4
    ],
@@ -442,7 +442,7 @@
    "max": 5,
    "minTime": 45,
    "maxTime": 120,
-   "weight": 3.839,
+   "weight": 3.8392,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 75
+   "pollVotes": 77
   },
   "327778": {
    "name": "ito",
@@ -800,7 +800,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1279,
+   "weight": 1.1273,
    "best": [
     3,
     4
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7204,
+   "weight": 3.7222,
    "best": [
     3
    ],
@@ -1021,7 +1021,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 90,
-   "weight": 2.614,
+   "weight": 2.6,
    "best": [
     2,
     3
@@ -1835,7 +1835,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 97
+   "pollVotes": 98
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -1882,7 +1882,8 @@
    "maxTime": 120,
    "weight": 2.3333,
    "best": [
-    3
+    3,
+    4
    ],
    "rec": [
     2,
@@ -1903,7 +1904,7 @@
     "Henneke Holst",
     "Cornel Krizsan"
    ],
-   "pollVotes": 6
+   "pollVotes": 7
   },
   "436842": {
    "name": "The Wondrous Museum",
@@ -2010,7 +2011,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.1538,
+   "weight": 2.1429,
    "best": [
     4
    ],
@@ -2031,7 +2032,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 9
+   "pollVotes": 10
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2162,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1723,
+   "weight": 1.1754,
    "best": [
     5,
     6
@@ -2192,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 283
+   "pollVotes": 284
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
