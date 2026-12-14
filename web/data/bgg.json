@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-13T19:17:18.544Z",
+ "updated": "2026-12-14T21:16:09.711Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -442,7 +442,7 @@
    "max": 5,
    "minTime": 45,
    "maxTime": 120,
-   "weight": 3.8392,
+   "weight": 3.8406,
    "best": [
     4
    ],
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7667,
+   "weight": 1.7581,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 77
+   "pollVotes": 81
   },
   "327778": {
    "name": "ito",
@@ -800,7 +800,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1273,
+   "weight": 1.1267,
    "best": [
     3,
     4
@@ -1095,7 +1095,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 621
+   "pollVotes": 623
   },
   "364356": {
    "name": "Company of Heroes: 2nd Edition",
@@ -1386,7 +1386,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 557
+   "pollVotes": 558
   },
   "400495": {
    "name": "JinxO",
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1111,
+   "weight": 3.1126,
    "best": [
     3
    ],
@@ -1871,7 +1871,7 @@
    "designers": [
     "Matt Leacock"
    ],
-   "pollVotes": 438
+   "pollVotes": 439
   },
   "436790": {
    "name": "Believe in Me! (Please)",
@@ -2032,7 +2032,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 10
+   "pollVotes": 13
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2163,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1754,
+   "weight": 1.1741,
    "best": [
     5,
     6
