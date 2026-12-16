@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-16T00:34:00.196Z",
+ "updated": "2026-12-16T15:30:08.740Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8461,
+   "weight": 3.8458,
    "best": [
     4
    ],
@@ -442,7 +442,7 @@
    "max": 5,
    "minTime": 45,
    "maxTime": 120,
-   "weight": 3.8406,
+   "weight": 3.8407,
    "best": [
     4
    ],
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7581,
+   "weight": 1.7619,
    "best": [
     4
    ],
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7231,
+   "weight": 3.7249,
    "best": [
     3
    ],
@@ -1969,7 +1969,7 @@
     "Tyler Cheves",
     "Brendon Cheves"
    ],
-   "pollVotes": 4
+   "pollVotes": 5
   },
   "441850": {
    "name": "Echoes of Time",
@@ -2011,7 +2011,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.1429,
+   "weight": 2.1333,
    "best": [
     4
    ],
@@ -2163,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1722,
+   "weight": 1.1715,
    "best": [
     5,
     6
@@ -2193,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 287
+   "pollVotes": 288
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2232,7 +2232,7 @@
     "Eric Olsen",
     "Alyssa Swatek"
    ],
-   "pollVotes": 34
+   "pollVotes": 35
   },
   "465849": {
    "name": "Codenames: Critical Role Adventures",
