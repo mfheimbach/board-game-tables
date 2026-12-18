@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-17T11:06:09.360Z",
+ "updated": "2026-12-18T10:40:26.285Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -321,7 +321,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 2.8811,
+   "weight": 2.8806,
    "best": [
     4
    ],
@@ -547,7 +547,7 @@
    "designers": [
     "Aurélien Picolet"
    ],
-   "pollVotes": 95
+   "pollVotes": 96
   },
   "301880": {
    "name": "Raiders of Scythia",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7249,
+   "weight": 3.7258,
    "best": [
     3
    ],
@@ -1064,7 +1064,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4689,
+   "weight": 3.4684,
    "best": [
     3,
     4
@@ -1176,7 +1176,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.129,
+   "weight": 3.125,
    "best": [
     2
    ],
@@ -1205,7 +1205,7 @@
     "Henry Audubon",
     "T.L. Simons"
    ],
-   "pollVotes": 31
+   "pollVotes": 32
   },
   "375651": {
    "name": "That's Not a Hat",
@@ -1350,7 +1350,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5393,
+   "weight": 3.5385,
    "best": [
     4
    ],
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1126,
+   "weight": 3.1124,
    "best": [
     3
    ],
@@ -2011,7 +2011,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.1333,
+   "weight": 2.125,
    "best": [
     4
    ],
