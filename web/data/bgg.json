@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-19T10:11:40.489Z",
+ "updated": "2026-12-20T10:16:15.645Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -479,7 +479,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 640
+   "pollVotes": 641
   },
   "295192": {
    "name": "Tinderblox",
@@ -521,7 +521,7 @@
    "max": 9,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.0787,
+   "weight": 1.0781,
    "best": [
     6,
     7
@@ -547,7 +547,7 @@
    "designers": [
     "Aurélien Picolet"
    ],
-   "pollVotes": 96
+   "pollVotes": 97
   },
   "301880": {
    "name": "Raiders of Scythia",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7258,
+   "weight": 3.7267,
    "best": [
     3
    ],
@@ -1005,6 +1005,7 @@
     "Card Play Conflict Resolution",
     "Deck, Bag, and Pool Building",
     "Hand Management",
+    "Lane Battler",
     "Selection Order Bid",
     "Simultaneous Action Selection",
     "Variable Player Powers"
@@ -1012,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 207
+   "pollVotes": 208
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -2011,7 +2012,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.125,
+   "weight": 2.1176,
    "best": [
     4
    ],
@@ -2243,7 +2244,6 @@
    "maxTime": 25,
    "weight": 2.6667,
    "best": [
-    3,
     4
    ],
    "rec": [
@@ -2269,7 +2269,7 @@
     "Vlaada Chvátil",
     "Felix Podlesny"
    ],
-   "pollVotes": 13
+   "pollVotes": 14
   },
   "469375": {
    "name": "Deckers: Duplicity",
