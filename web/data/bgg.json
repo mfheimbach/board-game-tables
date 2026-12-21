@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-20T10:16:15.645Z",
+ "updated": "2026-12-21T12:03:23.122Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 81
+   "pollVotes": 82
   },
   "327778": {
    "name": "ito",
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 208
+   "pollVotes": 210
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1351,7 +1351,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5392,
+   "weight": 3.542,
    "best": [
     4
    ],
@@ -1387,7 +1387,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 558
+   "pollVotes": 559
   },
   "400495": {
    "name": "JinxO",
@@ -1674,7 +1674,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 90,
-   "weight": 2.1875,
+   "weight": 2.2353,
    "best": [
     2
    ],
@@ -1701,7 +1701,7 @@
    "designers": [
     "Owen Davey"
    ],
-   "pollVotes": 19
+   "pollVotes": 20
   },
   "423577": {
    "name": "Valheim: The Board Game",
@@ -1836,7 +1836,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 98
+   "pollVotes": 99
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -2012,7 +2012,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.1176,
+   "weight": 2.1,
    "best": [
     4
    ],
@@ -2033,7 +2033,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 16
+   "pollVotes": 17
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2164,7 +2164,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1715,
+   "weight": 1.1775,
    "best": [
     5,
     6
@@ -2194,7 +2194,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 290
+   "pollVotes": 292
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2242,7 +2242,7 @@
    "max": 4,
    "minTime": 25,
    "maxTime": 25,
-   "weight": 2.6667,
+   "weight": 2.7,
    "best": [
     4
    ],
