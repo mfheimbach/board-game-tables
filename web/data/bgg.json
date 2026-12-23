@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-22T11:50:42.949Z",
+ "updated": "2026-12-23T11:40:45.601Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -353,7 +353,7 @@
    "designers": [
     "Eric M. Lang"
    ],
-   "pollVotes": 1090
+   "pollVotes": 1091
   },
   "237182": {
    "name": "Root",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8455,
+   "weight": 3.8456,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1471
+   "pollVotes": 1472
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 210
+   "pollVotes": 211
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.04,
+   "weight": 1.0385,
    "best": [
     5,
     6
@@ -1467,7 +1467,7 @@
    "max": 6,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.3333,
+   "weight": 1.3429,
    "best": [
     4
    ],
@@ -1488,7 +1488,7 @@
    "designers": [
     "Peter C. Hayward"
    ],
-   "pollVotes": 55
+   "pollVotes": 56
   },
   "409583": {
    "name": "Take the Throne",
@@ -1593,7 +1593,7 @@
     "Tim Eisner",
     "Ryan Swisher"
    ],
-   "pollVotes": 54
+   "pollVotes": 55
   },
   "419639": {
    "name": "Mind the Lines",
@@ -1845,7 +1845,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1115,
+   "weight": 3.1113,
    "best": [
     3
    ],
@@ -1872,7 +1872,7 @@
    "designers": [
     "Matt Leacock"
    ],
-   "pollVotes": 441
+   "pollVotes": 442
   },
   "436790": {
    "name": "Believe in Me! (Please)",
@@ -2164,7 +2164,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1769,
+   "weight": 1.1756,
    "best": [
     5,
     6
@@ -2194,7 +2194,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 292
+   "pollVotes": 294
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2203,7 +2203,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0323,
+   "weight": 1.0317,
    "best": [
     4,
     5,
@@ -2233,7 +2233,7 @@
     "Eric Olsen",
     "Alyssa Swatek"
    ],
-   "pollVotes": 35
+   "pollVotes": 36
   },
   "465849": {
    "name": "Codenames: Critical Role Adventures",
