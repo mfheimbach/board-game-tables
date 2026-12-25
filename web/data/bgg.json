@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-24T11:45:06.211Z",
+ "updated": "2026-12-25T11:40:13.649Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2669,
+   "weight": 4.2666,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 85
+   "pollVotes": 86
   },
   "327778": {
    "name": "ito",
@@ -823,7 +823,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 226
+   "pollVotes": 227
   },
   "334379": {
    "name": "Doodle Dash",
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 211
+   "pollVotes": 212
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1342,7 +1342,7 @@
    "designers": [
     "Adam Kwapiński"
    ],
-   "pollVotes": 122
+   "pollVotes": 123
   },
   "397598": {
    "name": "Dune: Imperium – Uprising",
@@ -2033,7 +2033,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 18
+   "pollVotes": 19
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2194,7 +2194,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 294
+   "pollVotes": 295
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
