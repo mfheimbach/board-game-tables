@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-25T11:40:13.649Z",
+ "updated": "2026-12-26T11:08:52.744Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -521,7 +521,7 @@
    "max": 9,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.0781,
+   "weight": 1.0775,
    "best": [
     6,
     7
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7612,
+   "weight": 1.7647,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 86
+   "pollVotes": 87
   },
   "327778": {
    "name": "ito",
@@ -1309,7 +1309,7 @@
    "max": 5,
    "minTime": 120,
    "maxTime": 180,
-   "weight": 3.7682,
+   "weight": 3.7566,
    "best": [
     4,
     5
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.0385,
+   "weight": 1.037,
    "best": [
     5,
     6
