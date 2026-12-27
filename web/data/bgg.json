@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-26T11:08:52.744Z",
+ "updated": "2026-12-27T11:17:31.495Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8456,
+   "weight": 3.8454,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1473
+   "pollVotes": 1475
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2666,
+   "weight": 4.2674,
    "best": [
     4
    ],
@@ -727,7 +727,7 @@
     "Vangelis Bagiartakis",
     "Varnavas Timotheou"
    ],
-   "pollVotes": 506
+   "pollVotes": 507
   },
   "324711": {
    "name": "Schadenfreude",
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7647,
+   "weight": 1.7571,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 87
+   "pollVotes": 88
   },
   "327778": {
    "name": "ito",
@@ -800,7 +800,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1267,
+   "weight": 1.1261,
    "best": [
     3,
     4
@@ -823,7 +823,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 227
+   "pollVotes": 228
   },
   "334379": {
    "name": "Doodle Dash",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.727,
+   "weight": 3.7319,
    "best": [
     3
    ],
@@ -1351,7 +1351,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5404,
+   "weight": 3.5396,
    "best": [
     4
    ],
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.037,
+   "weight": 1.0357,
    "best": [
     5,
     6
@@ -1419,7 +1419,7 @@
    "designers": [
     "Martin Ang"
    ],
-   "pollVotes": 23
+   "pollVotes": 25
   },
   "401110": {
    "name": "Dying Message",
@@ -1635,7 +1635,6 @@
    "maxTime": 120,
    "weight": 3,
    "best": [
-    1,
     2
    ],
    "rec": [
@@ -1665,7 +1664,7 @@
     "Francesco Grothe",
     "Dominik Schönleben"
    ],
-   "pollVotes": 11
+   "pollVotes": 12
   },
   "421254": {
    "name": "Fame & Fable",
@@ -1783,7 +1782,7 @@
    "max": 5,
    "minTime": 40,
    "maxTime": 40,
-   "weight": 2.2222,
+   "weight": 2.2162,
    "best": [
     4
    ],
@@ -2033,7 +2032,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 19
+   "pollVotes": 20
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2164,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.175,
+   "weight": 1.1767,
    "best": [
     5,
     6
@@ -2194,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 295
+   "pollVotes": 297
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2203,7 +2202,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0317,
+   "weight": 1.0312,
    "best": [
     4,
     5,
