@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-28T13:28:52.281Z",
+ "updated": "2026-12-29T12:51:35.763Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8445,
+   "weight": 3.8446,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1475
+   "pollVotes": 1476
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2674,
+   "weight": 4.2691,
    "best": [
     4
    ],
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7639,
+   "weight": 1.7808,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 89
+   "pollVotes": 91
   },
   "327778": {
    "name": "ito",
@@ -1309,7 +1309,7 @@
    "max": 5,
    "minTime": 120,
    "maxTime": 180,
-   "weight": 3.7386,
+   "weight": 3.7403,
    "best": [
     4,
     5
@@ -1387,7 +1387,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 561
+   "pollVotes": 562
   },
   "400495": {
    "name": "JinxO",
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.0333,
+   "weight": 1.0323,
    "best": [
     5,
     6
@@ -1419,7 +1419,7 @@
    "designers": [
     "Martin Ang"
    ],
-   "pollVotes": 25
+   "pollVotes": 26
   },
   "401110": {
    "name": "Dying Message",
@@ -1815,7 +1815,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3333,
+   "weight": 1.3295,
    "best": [
     4
    ],
@@ -1835,7 +1835,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 100
+   "pollVotes": 101
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1111,
+   "weight": 3.1125,
    "best": [
     3
    ],
@@ -2011,7 +2011,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 60,
-   "weight": 2.0952,
+   "weight": 2.1364,
    "best": [
     4
    ],
@@ -2032,7 +2032,7 @@
     "Brett J. Gilbert",
     "David Thompson (I)"
    ],
-   "pollVotes": 20
+   "pollVotes": 21
   },
   "446930": {
    "name": "Match Me If You Can",
@@ -2163,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1742,
+   "weight": 1.1718,
    "best": [
     5,
     6
@@ -2193,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 303
+   "pollVotes": 306
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2202,7 +2202,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0312,
+   "weight": 1.0303,
    "best": [
     4,
     5,
