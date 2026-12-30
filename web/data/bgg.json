@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-29T12:51:35.763Z",
+ "updated": "2026-12-30T12:01:55.616Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -2193,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 306
+   "pollVotes": 312
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
