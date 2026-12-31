@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-30T12:01:55.616Z",
+ "updated": "2026-12-31T12:31:54.257Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8446,
+   "weight": 3.8452,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1476
+   "pollVotes": 1477
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -479,7 +479,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 641
+   "pollVotes": 642
   },
   "295192": {
    "name": "Tinderblox",
@@ -700,7 +700,7 @@
    "max": 4,
    "minTime": 90,
    "maxTime": 180,
-   "weight": 4.2691,
+   "weight": 4.2688,
    "best": [
     4
    ],
@@ -727,7 +727,7 @@
     "Vangelis Bagiartakis",
     "Varnavas Timotheou"
    ],
-   "pollVotes": 507
+   "pollVotes": 508
   },
   "324711": {
    "name": "Schadenfreude",
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7808,
+   "weight": 1.7733,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 91
+   "pollVotes": 93
   },
   "327778": {
    "name": "ito",
@@ -800,7 +800,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1261,
+   "weight": 1.1256,
    "best": [
     3,
     4
@@ -823,7 +823,7 @@
    "designers": [
     "François Romain"
    ],
-   "pollVotes": 229
+   "pollVotes": 230
   },
   "334379": {
    "name": "Doodle Dash",
@@ -906,7 +906,7 @@
    "max": 6,
    "minTime": 120,
    "maxTime": 240,
-   "weight": 3.125,
+   "weight": 3.1244,
    "best": [
     5
    ],
@@ -943,7 +943,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 75,
-   "weight": 1.9611,
+   "weight": 1.9558,
    "best": [
     4
    ],
@@ -976,7 +976,7 @@
     "Jim Keifer",
     "Brian Neff"
    ],
-   "pollVotes": 175
+   "pollVotes": 176
   },
   "357873": {
    "name": "The Old King's Crown",
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7296,
+   "weight": 3.7329,
    "best": [
     3
    ],
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 213
+   "pollVotes": 214
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1022,7 +1022,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 90,
-   "weight": 2.6,
+   "weight": 2.5948,
    "best": [
     2,
     3
@@ -1056,7 +1056,7 @@
    "designers": [
     "Justin Kemppainen"
    ],
-   "pollVotes": 94
+   "pollVotes": 95
   },
   "359871": {
    "name": "Arcs",
@@ -1065,7 +1065,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4692,
+   "weight": 3.4698,
    "best": [
     3,
     4
@@ -1177,7 +1177,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.125,
+   "weight": 3.1212,
    "best": [
     2
    ],
@@ -1206,7 +1206,7 @@
     "Henry Audubon",
     "T.L. Simons"
    ],
-   "pollVotes": 32
+   "pollVotes": 33
   },
   "375651": {
    "name": "That's Not a Hat",
@@ -1247,7 +1247,7 @@
    "max": 4,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.9132,
+   "weight": 1.9095,
    "best": [
     3
    ],
@@ -1268,7 +1268,7 @@
    "designers": [
     "Thomas Dupont"
    ],
-   "pollVotes": 174
+   "pollVotes": 175
   },
   "380109": {
    "name": "Gibberers: The Word Game of Language Invention and Civilization Development",
@@ -1351,7 +1351,7 @@
    "max": 6,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.5396,
+   "weight": 3.5402,
    "best": [
     4
    ],
@@ -1387,7 +1387,7 @@
    "designers": [
     "Paul Dennen"
    ],
-   "pollVotes": 562
+   "pollVotes": 564
   },
   "400495": {
    "name": "JinxO",
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.0323,
+   "weight": 1.0312,
    "best": [
     5,
     6
@@ -1806,7 +1806,7 @@
    "designers": [
     "John D. Clair"
    ],
-   "pollVotes": 41
+   "pollVotes": 42
   },
   "432456": {
    "name": "dnup",
@@ -1815,7 +1815,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3295,
+   "weight": 1.3371,
    "best": [
     4
    ],
@@ -1835,7 +1835,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 101
+   "pollVotes": 102
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
@@ -1844,7 +1844,7 @@
    "max": 5,
    "minTime": 60,
    "maxTime": 150,
-   "weight": 3.1125,
+   "weight": 3.1142,
    "best": [
     3
    ],
@@ -1871,7 +1871,7 @@
    "designers": [
     "Matt Leacock"
    ],
-   "pollVotes": 443
+   "pollVotes": 444
   },
   "436790": {
    "name": "Believe in Me! (Please)",
@@ -1969,7 +1969,7 @@
     "Tyler Cheves",
     "Brendon Cheves"
    ],
-   "pollVotes": 5
+   "pollVotes": 6
   },
   "441850": {
    "name": "Echoes of Time",
@@ -2163,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1718,
+   "weight": 1.1745,
    "best": [
     5,
     6
