@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2026-12-31T12:31:54.257Z",
+ "updated": "2027-01-01T12:59:21.035Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 214
+   "pollVotes": 215
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1835,7 +1835,7 @@
    "designers": [
     "Kei Kajino (梶野 桂)"
    ],
-   "pollVotes": 102
+   "pollVotes": 103
   },
   "436217": {
    "name": "The Lord of the Rings: Fate of the Fellowship",
