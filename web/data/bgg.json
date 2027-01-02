@@ -1,6 +1,6 @@
 {
  "source": "BoardGameGeek XML API2",
- "updated": "2027-01-01T12:59:21.035Z",
+ "updated": "2027-01-02T11:38:19.582Z",
  "games": {
   "242": {
    "name": "Junta",
@@ -198,7 +198,7 @@
    "designers": [
     "Carl Chudyk"
    ],
-   "pollVotes": 615
+   "pollVotes": 616
   },
   "148319": {
    "name": "Tragedy Looper",
@@ -362,7 +362,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 90,
-   "weight": 3.8452,
+   "weight": 3.8454,
    "best": [
     4
    ],
@@ -398,7 +398,7 @@
    "designers": [
     "Cole Wehrle"
    ],
-   "pollVotes": 1477
+   "pollVotes": 1481
   },
   "245659": {
    "name": "Vampire: The Masquerade – Vendetta",
@@ -547,7 +547,7 @@
    "designers": [
     "Aurélien Picolet"
    ],
-   "pollVotes": 97
+   "pollVotes": 98
   },
   "301880": {
    "name": "Raiders of Scythia",
@@ -556,7 +556,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 80,
-   "weight": 2.7703,
+   "weight": 2.771,
    "best": [
     3
    ],
@@ -736,7 +736,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.7733,
+   "weight": 1.7763,
    "best": [
     4
    ],
@@ -755,7 +755,7 @@
    "designers": [
     "ctr"
    ],
-   "pollVotes": 93
+   "pollVotes": 95
   },
   "327778": {
    "name": "ito",
@@ -906,7 +906,7 @@
    "max": 6,
    "minTime": 120,
    "maxTime": 240,
-   "weight": 3.1244,
+   "weight": 3.1239,
    "best": [
     5
    ],
@@ -943,7 +943,7 @@
    "max": 4,
    "minTime": 45,
    "maxTime": 75,
-   "weight": 1.9558,
+   "weight": 1.956,
    "best": [
     4
    ],
@@ -985,7 +985,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.7329,
+   "weight": 3.7337,
    "best": [
     3
    ],
@@ -1013,7 +1013,7 @@
    "designers": [
     "Pablo Clark"
    ],
-   "pollVotes": 215
+   "pollVotes": 216
   },
   "358737": {
    "name": "Leviathan Wilds",
@@ -1065,7 +1065,7 @@
    "max": 4,
    "minTime": 60,
    "maxTime": 120,
-   "weight": 3.4698,
+   "weight": 3.4704,
    "best": [
     3,
     4
@@ -1396,7 +1396,7 @@
    "max": 7,
    "minTime": 30,
    "maxTime": 45,
-   "weight": 1.0312,
+   "weight": 1.0303,
    "best": [
     5,
     6
@@ -1419,7 +1419,7 @@
    "designers": [
     "Martin Ang"
    ],
-   "pollVotes": 26
+   "pollVotes": 27
   },
   "401110": {
    "name": "Dying Message",
@@ -1782,7 +1782,7 @@
    "max": 5,
    "minTime": 40,
    "maxTime": 40,
-   "weight": 2.2162,
+   "weight": 2.2105,
    "best": [
     4
    ],
@@ -1815,7 +1815,7 @@
    "max": 5,
    "minTime": 15,
    "maxTime": 20,
-   "weight": 1.3371,
+   "weight": 1.3444,
    "best": [
     4
    ],
@@ -2163,7 +2163,7 @@
    "max": 6,
    "minTime": 30,
    "maxTime": 30,
-   "weight": 1.1745,
+   "weight": 1.1733,
    "best": [
     5,
     6
@@ -2193,7 +2193,7 @@
     "Richard Garfield",
     "Takashi Ishida"
    ],
-   "pollVotes": 312
+   "pollVotes": 316
   },
   "463441": {
    "name": "Flip 7: With A Vengeance",
@@ -2202,7 +2202,7 @@
    "max": 28,
    "minTime": 20,
    "maxTime": 20,
-   "weight": 1.0303,
+   "weight": 1.029,
    "best": [
     4,
     5,
